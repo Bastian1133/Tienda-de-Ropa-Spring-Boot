@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es-mx" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+        </ul>
+    </nav>
+    <div>
+        <ul>
+            <li>ID: <span th:text="${producto.id}"></span></li>
+            <li>Nombre: <span th:text="${producto.nombre}"></span></li>
+            <li>Precio: $<span th:text="${producto.precio}"></span></li>
+            <li>Marca: <span th:text="${producto.marca}"></span></li>
+        </ul>
+    </div>
+</body>
+</html>
