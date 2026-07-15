@@ -31,3 +31,14 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Variables de entorno / credenciales locales (cuando conectes BD más adelante)
+.env
+application-local.properties
