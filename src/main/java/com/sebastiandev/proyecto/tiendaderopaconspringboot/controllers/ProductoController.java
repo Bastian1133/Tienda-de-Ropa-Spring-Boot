@@ -15,7 +15,7 @@ public class ProductoController {
 
     @GetMapping("/producto")
     public String producto(Model model) {
-        Producto producto = new Producto(5,"Vestido Blanco", 599, "Spring Fashion");
+        Producto producto = new Producto(5L,"Vestido Blanco", 599, "Spring Fashion");
 
         model.addAttribute("producto", producto);
         return "producto";
@@ -29,13 +29,13 @@ public class ProductoController {
     }
 
     @ModelAttribute("productos")
-    public List<Producto> usersModel() {
+    public List<Producto> productosModel() {
 
         return Arrays.asList(
-                new Producto(5,"Vestido Blanco", 599, "Spring Fashion"),
-                new Producto(2,"Playera Blanca", 249, "Spring Fashion"),
-                new Producto(3,"Falda Roja", 299, "Spring Fashion"),
-                new Producto(4,"Jeans Oversize", 999, "Spring Fashion")
+                new Producto(5L,"Vestido Blanco", 599, "Spring Fashion"),
+                new Producto(2L,"Playera Blanca", 249, "Spring Fashion"),
+                new Producto(3L,"Falda Roja", 299, "Spring Fashion"),
+                new Producto(4L,"Jeans Oversize", 999, "Spring Fashion")
         );
     }
 }

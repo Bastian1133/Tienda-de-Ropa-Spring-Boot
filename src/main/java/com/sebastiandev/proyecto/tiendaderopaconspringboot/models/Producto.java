@@ -1,7 +1,7 @@
 package com.sebastiandev.proyecto.tiendaderopaconspringboot.models;
 
 public class Producto {
-    private int id;
+    private Long id;
     private String nombre;
     private double precio;
     private String marca;
@@ -12,14 +12,14 @@ public class Producto {
     public Producto() {
     }
 
-    public Producto(int id, String nombre, double precio, String marca) {
+    public Producto(Long id, String nombre, double precio, String marca) {
         this.id = id;
         this.nombre = nombre;
         this.precio = precio;
         this.marca = marca;
     }
 
-    public Producto(int id, String nombre, double precio, String marca, String categoria, String talla, String color) {
+    public Producto(Long id, String nombre, double precio, String marca, String categoria, String talla, String color) {
         this.id = id;
         this.nombre = nombre;
         this.precio = precio;
@@ -29,11 +29,11 @@ public class Producto {
         this.color = color;
     }
 
-    public int getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(Long id) {
         this.id = id;
     }
 

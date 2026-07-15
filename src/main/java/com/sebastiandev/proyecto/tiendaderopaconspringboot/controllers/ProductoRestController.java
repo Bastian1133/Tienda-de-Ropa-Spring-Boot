@@ -12,15 +12,15 @@ public class ProductoRestController {
     @GetMapping("/producto")
     public Producto producto() {
 
-        return new Producto(1,"Playera Oversize Negra", 399, "Spring Fashion");
+        return new Producto(1L,"Playera Oversize Negra", 399, "Spring Fashion");
     }
 
     @GetMapping("/productos")
     public List<Producto> productos() {
-        Producto producto = new Producto(1,"Playera Oversize Negra", 399, "Spring Fashion");
-        Producto producto2 = new Producto(2,"Playera Blanca", 249, "Spring Fashion");
-        Producto producto3 = new Producto(3,"Falda Roja", 299, "Spring Fashion");
-        Producto producto4 = new Producto(4,"Jeans Oversize", 999, "Spring Fashion");
+        Producto producto = new Producto(1L,"Playera Oversize Negra", 399, "Spring Fashion");
+        Producto producto2 = new Producto(2L,"Playera Blanca", 249, "Spring Fashion");
+        Producto producto3 = new Producto(3L,"Falda Roja", 299, "Spring Fashion");
+        Producto producto4 = new Producto(4L,"Jeans Oversize", 999, "Spring Fashion");
 
         List<Producto> listaProductos = new ArrayList<>();
         listaProductos.add(producto);
@@ -32,7 +32,7 @@ public class ProductoRestController {
     }
 
     @GetMapping("/productos/{id}")
-    public Producto productoId(@PathVariable Integer id) {
+    public Producto productoId(@PathVariable Long id) {
         Producto producto = new Producto();
         producto.setId(id);
         producto.setMarca("Adidas");
@@ -49,7 +49,7 @@ public class ProductoRestController {
             @RequestParam(required = false) String talla,
             @RequestParam(required = false) String color) {
         Producto producto = new Producto();
-        producto.setId(1);
+        producto.setId(1L);
         producto.setMarca(marca);
         producto.setPrecio(399);
         producto.setNombre("Playera Oversize Negra");
