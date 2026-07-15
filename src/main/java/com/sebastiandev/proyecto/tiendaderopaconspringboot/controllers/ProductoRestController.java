@@ -41,4 +41,22 @@ public class ProductoRestController {
 
         return producto;
     }
+
+    @GetMapping("/productos/buscar")
+    public Producto buscar(
+            @RequestParam(required = false) String marca,
+            @RequestParam(required = false) String categoria,
+            @RequestParam(required = false) String talla,
+            @RequestParam(required = false) String color) {
+        Producto producto = new Producto();
+        producto.setId(1);
+        producto.setMarca(marca);
+        producto.setPrecio(399);
+        producto.setNombre("Playera Oversize Negra");
+        producto.setCategoria(categoria);
+        producto.setTalla(talla);
+        producto.setColor(color);
+
+        return producto;
+    }
 }
