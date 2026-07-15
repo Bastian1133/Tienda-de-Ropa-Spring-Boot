@@ -59,4 +59,9 @@ public class ProductoRestController {
 
         return producto;
     }
+
+    @PostMapping("/productos/crear")
+    public Producto crearProducto(@RequestBody Producto producto) {
+        return producto;
+    }
 }
