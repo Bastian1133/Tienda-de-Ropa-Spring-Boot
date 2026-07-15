@@ -1,9 +1,7 @@
 package com.sebastiandev.proyecto.tiendaderopaconspringboot.controllers;
 
 import com.sebastiandev.proyecto.tiendaderopaconspringboot.models.Producto;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.util.*;
 
@@ -31,5 +29,16 @@ public class ProductoRestController {
         listaProductos.add(producto4);
 
         return listaProductos;
+    }
+
+    @GetMapping("/productos/{id}")
+    public Producto productoId(@PathVariable Integer id) {
+        Producto producto = new Producto();
+        producto.setId(id);
+        producto.setMarca("Adidas");
+        producto.setPrecio(2299);
+        producto.setNombre("Adidas Predator");
+
+        return producto;
     }
 }
