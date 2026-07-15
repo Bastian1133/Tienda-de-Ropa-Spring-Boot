@@ -13,5 +13,26 @@
             <li><a href="nosotros.html">Nosotros</a></li>
         </ul>
     </nav>
+    <div th:if="${productos.isEmpty()}">No hay productos disponibles.</div>
+    <div>
+        <table th:if="${not productos.isEmpty()}">
+            <thead>
+                <tr>
+                    <th>id</th>
+                    <th>nombre</th>
+                    <th>precio</th>
+                    <th>marca</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="producto: ${productos}">
+                    <td th:text="${producto.id}"></td>
+                    <td th:text="${producto.nombre}"></td>
+                    <td th:text="${producto.precio}"></td>
+                    <td th:text="${producto.marca == null}">-</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
 </body>
 </html>
